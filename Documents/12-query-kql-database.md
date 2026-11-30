@@ -1,6 +1,6 @@
 # Query Data in a Microsoft Fabric Eventhouse
 
-![Query Data in a Microsoft Fabric Eventhouse](images/12-query-kql-database.png)
+![Query Data in a Microsoft Fabric Eventhouse](/images/12-query-kql-database.png)
 
 ## Topic definition
 
