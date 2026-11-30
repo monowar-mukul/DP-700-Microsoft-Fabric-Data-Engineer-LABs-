@@ -1,6 +1,6 @@
 # Ingest Real-Time Data with Eventstream
 
-![Ingest Real-Time Data with Eventstream](images/09-real-time-analytics-eventstream.png)
+![Ingest Real-Time Data with Eventstream](/images/09-real-time-analytics-eventstream.png)
 
 ## Topic definition
 
