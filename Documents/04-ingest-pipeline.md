@@ -1,6 +1,6 @@
 # Ingest Data with a Fabric Pipeline
 
-![Ingest Data with a Fabric Pipeline](images/04-ingest-pipeline.png)
+![Ingest Data with a Fabric Pipeline](/images/04-ingest-pipeline.png)
 
 ## Topic definition
 
