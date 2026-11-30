@@ -1,6 +1,6 @@
 # Secure Data Access in Microsoft Fabric
 
-![Secure Data Access in Microsoft Fabric](images/19-secure-data-access.png)
+![Secure Data Access in Microsoft Fabric](/images/19-secure-data-access.png)
 
 ## Topic definition
 
