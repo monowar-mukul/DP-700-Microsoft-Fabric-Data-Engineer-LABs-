@@ -1,6 +1,6 @@
 # Analyze Data in a Fabric Warehouse
 
-![Analyze Data in a Fabric Warehouse](images/06-data-warehouse.png)
+![Analyze Data in a Fabric Warehouse](/images/06-data-warehouse.png)
 
 ## Topic definition
 
