@@ -1,6 +1,6 @@
 # Implement a Medallion Lakehouse Architecture
 
-![Implement a Medallion Lakehouse Architecture](images/03b-medallion-lakehouse.png)
+![Implement a Medallion Lakehouse Architecture](/images/03b-medallion-lakehouse.png)
 
 ## Topic definition
 
