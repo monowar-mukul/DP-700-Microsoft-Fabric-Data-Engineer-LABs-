@@ -1,6 +1,6 @@
 # Create a Microsoft Fabric Lakehouse
 
-![Create a Microsoft Fabric Lakehouse](images/01-create-lakehouse.png)
+![Create a Microsoft Fabric Lakehouse](/images/01-create-lakehouse.png)
 
 ## Topic definition
 
