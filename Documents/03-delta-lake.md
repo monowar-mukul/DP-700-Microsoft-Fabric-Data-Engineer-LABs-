@@ -1,6 +1,6 @@
 # Use Delta Tables in Apache Spark
 
-![Use Delta Tables in Apache Spark](images/03-delta-lake.png)
+![Use Delta Tables in Apache Spark](/images/03-delta-lake.png)
 
 ## Topic definition
 
