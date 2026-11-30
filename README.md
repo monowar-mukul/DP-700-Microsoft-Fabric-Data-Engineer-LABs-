@@ -28,7 +28,7 @@ This repository contains comprehensive video tutorials covering all labs for the
 | 13 | Secure data in a data warehouse | [GitHub Lab](https://github.com/CloudLabs-MOC/DP-700-Microsoft-Fabric-Data-Engineer/blob/main/Instructions/Labs/06d-secure-data-warehouse.md) | [YouTube](https://youtu.be/DPj3uyWn23c) |
 | 14 | Implement deployment pipelines in Microsoft Fabric | [GitHub Lab](https://github.com/CloudLabs-MOC/DP-700-Microsoft-Fabric-Data-Engineer/blob/main/Instructions/Labs/21-implement-cicd.md) | [YouTube](https://youtu.be/fUW-BGKf0xU) |
 | 15 | Monitor Fabric activity in the monitoring hub | [GitHub Lab](https://github.com/CloudLabs-MOC/DP-700-Microsoft-Fabric-Data-Engineer/blob/main/Instructions/Labs/18-monitor-hub.md) | [YouTube](https://youtu.be/L3qE8vOXofg) |
-| 16 | Secure data access in Microsoft Fabric | [GitHub Lab](https://github.com/CloudLabs-MOC/DP-700-Microsoft-Fabric-Data-Engineer/blob/main/Instructions/Labs/19-secure-data-access.md) | [GitHub Lab](https://youtu.be/fnw4lI3hSUc?si=WjUBxHtfRa6ONdN_) |
+| 16 | Secure data access in Microsoft Fabric | [GitHub Lab](https://github.com/CloudLabs-MOC/DP-700-Microsoft-Fabric-Data-Engineer/blob/main/Instructions/Labs/19-secure-data-access.md) | [YouTube](https://youtu.be/fnw4lI3hSUc?si=WjUBxHtfRa6ONdN_) |
 
 ## 🎯 Learning Path
 
