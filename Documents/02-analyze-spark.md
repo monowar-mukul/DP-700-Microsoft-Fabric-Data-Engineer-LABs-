@@ -1,6 +1,6 @@
 # Analyze Data with Apache Spark in Microsoft Fabric
 
-![Analyze Data with Apache Spark in Microsoft Fabric](images/02-analyze-spark.png)
+![Analyze Data with Apache Spark in Microsoft Fabric](/images/02-analyze-spark.png)
 
 ## Topic definition
 
