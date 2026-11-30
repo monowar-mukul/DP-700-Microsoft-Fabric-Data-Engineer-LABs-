@@ -1,6 +1,6 @@
 # Secure a Microsoft Fabric Data Warehouse
 
-![Secure a Microsoft Fabric Data Warehouse](images/06d-secure-data-warehouse.png)
+![Secure a Microsoft Fabric Data Warehouse](/images/06d-secure-data-warehouse.png)
 
 ## Topic definition
 
