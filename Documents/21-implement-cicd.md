@@ -1,6 +1,6 @@
 # Implement Deployment Pipelines in Microsoft Fabric
 
-![Implement Deployment Pipelines in Microsoft Fabric](images/21-implement-cicd.png)
+![Implement Deployment Pipelines in Microsoft Fabric](/images/21-implement-cicd.png)
 
 ## Topic definition
 
