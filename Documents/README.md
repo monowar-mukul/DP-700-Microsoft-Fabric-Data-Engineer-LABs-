@@ -30,4 +30,4 @@ Documentation/
     <lab>.png
 ```
 
-All image links use relative paths and will render when the `Documentation` folder is committed to GitHub without changing its internal structure.
+
