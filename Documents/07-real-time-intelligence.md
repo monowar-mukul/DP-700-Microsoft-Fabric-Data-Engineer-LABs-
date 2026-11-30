@@ -1,6 +1,6 @@
 # Get Started with Real-Time Intelligence
 
-![Get Started with Real-Time Intelligence](images/07-real-time-intelligence.png)
+![Get Started with Real-Time Intelligence](/images/07-real-time-intelligence.png)
 
 ## Topic definition
 
