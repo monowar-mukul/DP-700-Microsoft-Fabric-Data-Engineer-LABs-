@@ -1,6 +1,6 @@
 # Monitor Fabric Activity
 
-![Monitor Fabric Activity](images/18-monitor-hub.png)
+![Monitor Fabric Activity](/images/18-monitor-hub.png)
 
 ## Topic definition
 
