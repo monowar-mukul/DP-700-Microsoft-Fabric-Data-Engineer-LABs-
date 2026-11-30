@@ -1,6 +1,6 @@
 # Load a Fabric Warehouse Using T-SQL
 
-![Load a Fabric Warehouse Using T-SQL](images/06a-data-warehouse-load.png)
+![Load a Fabric Warehouse Using T-SQL](/images/06a-data-warehouse-load.png)
 
 ## Topic definition
 
