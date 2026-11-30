@@ -1,6 +1,6 @@
 # Create and Use Dataflows Gen2
 
-![Create and Use Dataflows Gen2](images/05-dataflows-gen2.png)
+![Create and Use Dataflows Gen2](/images/05-dataflows-gen2.png)
 
 ## Topic definition
 
